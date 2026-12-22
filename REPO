@@ -71,9 +71,9 @@ f:a630a62780d7576d5d2e7c32a7abb468:rust/0005-compiler-Use-aarch64-linux-gnu-gcc-
 f:19368ee574587ede69279d0ea4993558:rust/0006-compiler-Swap-primary-and-secondary-lib-dirs.patch
 f:a68528b0fd1e5420b6f851ae579e97a4:rust/.nostrip
 f:79104f719232868d0f283fdd9c5b5d25:rust/.md5sum
-f:9957552f81a5f50a3c7d744dc76ff21e:compiler-rt/Pkgfile
-f:30ce6222e372283b1153908ed05d46d6:compiler-rt/.footprint
-f:3414967740f72b522c17e849c32bcae3:compiler-rt/.md5sum
+f:d6f3a221013a53f1bd5dabe6e734f7e2:compiler-rt/Pkgfile
+f:1aa08d0e5ec476b4ecc9b1d3c3a3b0cd:compiler-rt/.footprint
+f:2125de7ce0ba0353925d5fb8be52ba1a:compiler-rt/.md5sum
 f:2d0a24dc5ce4b8641aa90e04e2a27898:grub2/README
 f:0e57238cbe8a5afd4f55b73a12becee1:grub2/Pkgfile
 f:fc1de0fd5ce0f235906da98aefbd9517:grub2/unifont-9.0.06.pcf.gz
@@ -89,10 +89,10 @@ f:ce1d3f72b19797db6821a5c00588905b:gobject-introspection/Pkgfile
 f:51cb0a1c0ee594cc64a4469fe5d75a38:gobject-introspection/.footprint
 f:ef8f0b8deb7e984dc2f73bf994bf3e7b:gobject-introspection/.md5sum
 f:2c6bf25a88ae1b977652ecca17c46bea:llvm/README
-f:cb082472330714ad1d77419fa076d4ce:llvm/Pkgfile
-f:7ac300d2a612a7280d91736e9475fa30:llvm/.footprint
+f:5ed0cf398dac0de1963020394fc74c20:llvm/Pkgfile
+f:fa3ece89eba9788c392dd7adf1484ce5:llvm/.footprint
 f:7fc6870fe0887ee43a2f0b720e4cdd4f:llvm/install-prefix.patch
-f:05364cfe218d50cb2a43e84fa0ebf075:llvm/.md5sum
+f:3e6df5115c509f98484151b7c3905209:llvm/.md5sum
 f:f979542422a264d0af21bb151ff2bcbd:firefox-bin/README
 f:48c4e73fdcf740a9e455e42f61fc75d1:firefox-bin/firefox.desktop
 f:37f80be38b46f3a3e9e10f86b9375935:firefox-bin/Pkgfile
