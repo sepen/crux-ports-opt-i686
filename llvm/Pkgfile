@@ -23,6 +23,7 @@ build() {
         -D CMAKE_C_FLAGS_RELEASE="$CFLAGS" \
         -D CMAKE_CXX_FLAGS_RELEASE="$CXXFLAGS" \
         -D LLVM_TARGETS_TO_BUILD="X86" \
+        -D LLVM_HOST_TRIPLE=i686-unknown-linux-gnu \
         -D LLVM_BINUTILS_INCDIR=/usr/include \
         -D LLVM_BUILD_LLVM_DYLIB=ON \
         -D LLVM_LINK_LLVM_DYLIB=ON \
@@ -43,7 +44,7 @@ build() {
         -D LLVM_INCLUDE_TESTS=OFF \
         -D LLVM_ENABLE_OCAMLDOC=OFF \
         -D LLVM_ENABLE_LIBCXX=OFF \
-        -D LLVM_ENABLE_LLD="$(prt-get isinst lld >/dev/null && echo ON || echo OFF)" \
+        -D LLVM_ENABLE_LLD="OFF" \
         -D LLVM_INCLUDE_BENCHMARKS=OFF \
         -D LLVM_APPEND_VC_REV=OFF \
         -Wno-dev
