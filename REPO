@@ -5,6 +5,7 @@ d:rust-bin
 d:grub2-efi
 d:python3-pyyaml
 d:thunderbird-bin
+d:fmt
 d:mpv
 d:ffmpeg
 d:docker
@@ -41,6 +42,10 @@ f:5897ffb44ff931de1476a329c413c3b2:thunderbird-bin/thunderbird.desktop
 f:a562967c078701d405eff29b0ae220b6:thunderbird-bin/policies.json
 f:46cbe00366f4e7d2e42f402da070a32a:thunderbird-bin/.footprint
 f:bce794b7a1be74208767818e3acc055a:thunderbird-bin/.md5sum
+f:cda71f0f431f04e411dcd09d42f3f431:fmt/Pkgfile
+f:3c91222f264a49e8ce941dd65fed1e52:fmt/.footprint
+f:82c761bd77f79b5ca03ab578656b2044:fmt/fmt-i686-uint128-not.patch
+f:2727bc73ca78c3d5756c9b5d67756ab0:fmt/.md5sum
 f:2afb336186c3466ee6604e8c9d55b635:mpv/README
 f:d10e23cc0ce47c505e0eac7a910709e2:mpv/Pkgfile
 f:6faf3fbf8bf78c10ccfc18e277383b07:mpv/.footprint
