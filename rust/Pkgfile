@@ -6,9 +6,9 @@
 # Optional: clang libgit2 polly sccache
 
 name=rust
-version=1.94.1
-_date=2026-01-22
-_rustc=1.93.0
+version=1.101.0
+_date=2026-11-12
+_rustc=1.100.0
 _cargo=$_rustc
 release=1
 
@@ -76,7 +76,7 @@ build() {
 
 cat <<- EOF > $SRC/bootstrap.toml
 profile = "dist"
-change-id = 148671
+change-id = 163731
 
 [llvm]
 download-ci-llvm = false
@@ -186,6 +186,7 @@ EOF
     # also remove lto not because i686 can't use it, but because it
     # almost always breaks or wastes huge resources on 32-bit systems
     export RUSTFLAGS+=' -A dead_code -C lto=off'
+    unset CARGO_ENCODED_RUSTFLAGS RUSTC_BOOTSTRAP CARGO_INCREMENTAL RUSTC_WRAPPER
 
     unset CFLAGS CXXFLAGS
 

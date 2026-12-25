@@ -4,7 +4,7 @@ f9d38b634d10e1353a4c1200e11401f9  0003-bootstrap-Workaround-for-system-stage0.pa
 6ee6690b08086d4a6c949d23829d299b  0004-compiler-Change-LLVM-targets.patch
 a630a62780d7576d5d2e7c32a7abb468  0005-compiler-Use-aarch64-linux-gnu-gcc-to-link-aarch64-t.patch
 19368ee574587ede69279d0ea4993558  0006-compiler-Swap-primary-and-secondary-lib-dirs.patch
-981cdda33f8cddad706a6a8fa38845d4  cargo-1.93.0-i686-unknown-linux-gnu.tar.xz
-d3a567016b03ce2c66a2551cbe9c6cf7  rust-std-1.93.0-i686-unknown-linux-gnu.tar.xz
-75606fb4ba8d74cc0a8ecf5d23830b1c  rustc-1.93.0-i686-unknown-linux-gnu.tar.xz
-cb3b3c8da3b876c6f690d4bcb1213fde  rustc-1.94.1-src.tar.xz
+cfe6e28f13af5c80ac66abb2840d4185  cargo-1.100.0-i686-unknown-linux-gnu.tar.xz
+a42ac43e5b70837a87cab70ee679b02e  rust-std-1.100.0-i686-unknown-linux-gnu.tar.xz
+fcfe19380299ac43bd2ef76e8f90b258  rustc-1.100.0-i686-unknown-linux-gnu.tar.xz
+cd7f5058e6d9ab1542532ef57ea7e3a5  rustc-1.101.0-src.tar.xz
