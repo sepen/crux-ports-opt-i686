@@ -1,11 +1,11 @@
 # Description: the Rust language, binary version
 # URL: https://rust-lang.org/
 # Maintainer: John McQuah, jmcquah at disroot dot org
-#_Arch Maintainer: Jose Beneyto, sepen at crux-arm dot nu
+# Arch Maintainer: Jose Beneyto, sepen at crux-arm dot nu
 # Depends on: llvm
 
 name=rust-bin
-version=1.97.0
+version=1.100.1
 release=1
 source=(https://static.rust-lang.org/dist/rust-$version-i686-unknown-linux-gnu.tar.gz)
 
