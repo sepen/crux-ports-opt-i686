@@ -1,0 +1,28 @@
+# Description: An open-source formatting library
+# URL: https://fmt.dev/latest/index.html
+# Maintainer: Tim Biermann, tbier at posteo dot de
+# Arch Maintainer: Jose Beneyto, sepen at crux-arm dot nu
+# Depends on:
+
+name=fmt
+version=12.2.1
+release=1
+source=(https://github.com/fmtlib/$name/archive/$version/$name-$version.tar.gz
+    fmt-i686-uint128-not.patch)
+
+build() {
+  # fixed upstream after 12.2.1: https://github.com/fmtlib/fmt/pull/4813
+  patch -Np1 -d $name-$version -i $SRC/fmt-i686-uint128-not.patch
+
+  cmake -S $name-$version -B build -G Ninja \
+    -D CMAKE_INSTALL_PREFIX=/usr \
+    -D CMAKE_INSTALL_LIBDIR=lib \
+    -D CMAKE_BUILD_TYPE=Release \
+    -D CMAKE_CXX_FLAGS_RELEASE="$CXXFLAGS" \
+    -D BUILD_SHARED_LIBS=ON \
+    -D CMAKE_POSITION_INDEPENDENT_CODE=ON \
+    -D FMT_TEST=OFF \
+    -Wno-dev
+  cmake --build build
+  DESTDIR=$PKG cmake --install build
+}
