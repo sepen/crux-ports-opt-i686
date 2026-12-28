@@ -48,8 +48,8 @@ jobs:
 
       - name: Clone upstreams
         run: |
-          git clone -q --filter=blob:none --single-branch -b "$UPSTREAM_BRANCH" "$UPSTREAM_URL" upstream
-          git clone -q --depth 1 -b "$UPSTREAM_BRANCH" "$OTHER_URL" other
+          bash self/.github/scripts/clone-upstream.sh --filter=blob:none --single-branch -b "$UPSTREAM_BRANCH" "$UPSTREAM_URL" upstream
+          bash self/.github/scripts/clone-upstream.sh --depth 1 -b "$UPSTREAM_BRANCH" "$OTHER_URL" other
 
       - name: Report
         env:
